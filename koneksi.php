@@ -11,7 +11,7 @@ $daftar_kode         = ['LAB-PRJ-01', 'LAB-RTR-02', 'LAB-KBL-03', 'LAB-MLT-04'];
 
 $koneksi = mysqli_connect('localhost',
  'root', '12345',
- 'uapwebsite');
+ 'db_uap_simlab');
 if (!$koneksi) { die('Koneksi database gagal: ' . mysqli_connect_error()); }
 mysqli_set_charset($koneksi, 'utf8mb4');
 
